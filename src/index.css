@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+body { font-family: 'Inter', sans-serif; }
+@media print {
+  .no-print { display: none; }
+}
+.touch-none { touch-action: none; }
+#pdf-render-container {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  width: 800px;
+  background: white;
+}

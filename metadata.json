@@ -1,0 +1,7 @@
+{
+  "name": "Patitour N8N - Gestão de Contratos",
+  "description": "Sistema completo para gestão de viagens pedagógicas, criação de contratos e controle de alunos para a Patitour.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
